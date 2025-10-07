@@ -1,0 +1,22 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.header-navbar {
+  background-color: #73e454;
+   
+}
+/* .header-navbar img {
+  
+width: 100%;
+} */
+
+body{
+  margin: 8px 0px 5px 9px;
+  border: 1px solid black;
+  /* margin-top: 8px;
+  margin-bottom: 5px; 
+  margin-left: 8px;
+  margin-right: 5px;
+  padding: 8px; */
+}
